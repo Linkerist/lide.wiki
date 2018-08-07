@@ -1,0 +1,2 @@
+How to adjust the command with your special redis version reluctantly.  
+The compatible problem can not be complete resolute. You know, it is very difficult to design a entirely compatible client since the protocols and commands semantics changed.
