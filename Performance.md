@@ -1,0 +1,1 @@
+I tested redis-cpp with other redis clients written in C++, as a result, redis-cpp performance good. see benchmarks.
