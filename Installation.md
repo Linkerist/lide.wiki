@@ -1,0 +1,1 @@
+Just include the unique header file named "redis-cpp.hpp", and you can use this in your program.
